@@ -1,0 +1,39 @@
+﻿  CentrolCache.cpp
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(124,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“CentrolCache.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(131,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“CentrolCache.cpp”)
+  
+  PageCache.cpp
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(124,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“PageCache.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(131,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“PageCache.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\PageCache.cpp(8,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  ThreadCache.cpp
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(124,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“ThreadCache.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(131,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“ThreadCache.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\ThreadCache.cpp(25,48): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+  commom.cpp
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(124,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“commom.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(131,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“commom.cpp”)
+  
+  test.cpp
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(124,23): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“test.cpp”)
+  
+D:\CB\Fixed-size memory pool0\Fixed-size memory pool0\common.h(131,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“test.cpp”)
+  
+  正在生成代码...
+  Fixed-size memory pool0.vcxproj -> D:\CB\Fixed-size memory pool0\x64\Debug\Fixed-size memory pool0.exe
